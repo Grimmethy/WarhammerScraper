@@ -1,6 +1,10 @@
 # warhammerscraper: repo map
 
 <!-- wiki-index:start -->
+## Written about this repo
+
+- [[doc/agents/codebase-map]]
+
 ## Areas
 
 - [[doc/index/warhammerscraper-root|./]] -- 10 files
@@ -40,7 +44,7 @@
 - [[doc/index/warhammerscraper-claude-skills-writing-fragments|.claude/skills/writing-fragments/]] -- 1 file
 - [[doc/index/warhammerscraper-claude-skills-writing-great-skills|.claude/skills/writing-great-skills/]] -- 2 files
 - [[doc/index/warhammerscraper-claude-skills-writing-shape|.claude/skills/writing-shape/]] -- 1 file
-- [[doc/index/warhammerscraper-docs-agents|docs/agents/]] -- 3 files
+- [[doc/index/warhammerscraper-docs-agents|docs/agents/]] -- 4 files
 - [[doc/index/warhammerscraper-docs-architecture-reviews|docs/architecture-reviews/]] -- 1 file
 - [[doc/index/warhammerscraper-factions|factions/]] -- 7 files
 - [[doc/index/warhammerscraper-scripts|scripts/]] -- 1 file
